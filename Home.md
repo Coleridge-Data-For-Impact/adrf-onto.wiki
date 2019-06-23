@@ -1,4 +1,13 @@
-A mid-level ontology for the ADRF framework.
+A mid-level ontology for [linked data](http://linkeddata.org/) with the ADRF framework use cases.
+
+NB: ["Turtle"](https://www.w3.org/TR/turtle/) format is used for what people need to read and understand, 
+while ["JSON-LD"] format is used for what machine need to process.
+
+Multiple upper ontologies get referenced:
+
+* [Schema.org](https://schema.org/) vocabulary
+* [Library of Congress](http://id.loc.gov/authorities/subjects.html) subject headings and authorities
+* [DBpedia](https://wiki.dbpedia.org/) resources
 
 # References
 
