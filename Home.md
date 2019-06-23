@@ -15,3 +15,4 @@ See the "Vocabulary" page for detailed listings of our local entities -- and our
 
 * ["Understanding Linked Data Formats"](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
 * ["A Standard to build Knowledge Graphs: 12 Facts about SKOS"](https://semantic-web.com/2017/08/21/standard-build-knowledge-graphs-12-facts-skos/)
+* ["Inspecting an ontology with RDFLib"](http://www.michelepasin.org/blog/2011/07/18/inspecting-an-ontology-with-rdflib/)
