@@ -1,7 +1,7 @@
-A mid-level ontology for [linked data](http://linkeddata.org/) with the ADRF framework use cases, based on [SKOS](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102/).
+A mid-level ontology for [linked data](http://linkeddata.org/) with the ADRF framework use cases, based on [*SKOS*](https://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20051102/).
 
 Note that ["Turtle"](https://www.w3.org/TR/turtle/) format is used for what people need to read and understand, 
-while ["JSON-LD"](https://json-ld.org/) format is used for the data that machines need to process.
+while [*JSON-LD*](https://json-ld.org/) format is used for the data that machines need to process.
 
 Several upper ontologies are also leveraged:
 
