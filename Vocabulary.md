@@ -10,6 +10,14 @@ This entity is the central focus for representing metadata about data, including
 ---
 (TODO)
 
+# Analyst
+
+Staff from within an agency who make use of a [dataset](#Dataset), starting from a topic of interest, then pulling together related publications, data, tools, and examples of analysis to plan and specify the work they need to perform.
+
+# Dataset_Lifecycle
+
+The major processes in the lifecycle of a [dataset](#Dataset), including _ingestion_, _access request/approval_, _data preparation_, _archival_, and _destruction_.
+
 # Data_Provider
 
 An agency or other organization which owns a [dataset](#Dataset) available in the ADRF framework.
@@ -22,9 +30,6 @@ A user of the ADRF framework, nominated by the [data provider](#Data_Provider), 
 
 The organization of the ADRF framework user who is the designated [data steward](#Data_Steward) for a given [dataset](#Dataset).
 
----
+# Researcher
 
-analyst: staff from within an agency who make use of a dataset – starting from a topic of interest, trying to pull together related publications, data, tools, and examples of analysis to plan and specify the work they need to perform.
-researcher: similar to analysts although from outside an agency, typically from academia.
-
-dataset lifecycle: the major processes include ingestion, access request/approval, data preparation, archival, and destruction.
+Similar to [analysts](#Analyst) although from outside an agency, typically from academia.
