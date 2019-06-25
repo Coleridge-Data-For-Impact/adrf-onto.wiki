@@ -8,6 +8,12 @@ Several upper ontologies are also leveraged:
 * [Schema.org](https://schema.org/) vocabulary
 * [Library of Congress](http://id.loc.gov/authorities/subjects.html) subject headings and authorities
 * [DBpedia](https://wiki.dbpedia.org/) resources
+* [SAGE Social Science Thesaurus](https://concepts.sagepub.com/vocabularies/social-science/en/groups) vocabulary
+* [NIH Mesh](https://id.nlm.nih.gov/mesh/) vocabulary (used by SAGE)
+
+Other controlled vocabularies which will be useful:
+
+* [VoID](https://www.w3.org/TR/void/#dataset)
 
 See the "Vocabulary" page for detailed listings of our local entities -- and our TODO list.
 
