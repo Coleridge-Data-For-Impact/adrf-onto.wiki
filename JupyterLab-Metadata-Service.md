@@ -16,7 +16,7 @@ Prior to the Metadata Explorer, JupyterLab _itself_ had no standard way to answe
     *   What _version_ of this dataset am I using?
     *   Who _curated_ this dataset?
     *   What other _analysis_ use this dataset?
-    *   What other _datasets _are being used with this dataset?
+    *   What other _datasets_ are being used with this dataset?
 *   Questions about **notebooks**:
     *   Who _first created_ this notebook?
     *   Who has _contributed_ to this notebook?
