@@ -14,6 +14,7 @@ Several upper ontologies are also leveraged:
 Other controlled vocabularies which will be useful:
 
 * [VoID](https://www.w3.org/TR/void/#dataset)
+* [DCAT](https://www.w3.org/TR/vocab-dcat/)
 
 See the "Vocabulary" page for detailed listings of our local entities -- and our TODO list.
 
