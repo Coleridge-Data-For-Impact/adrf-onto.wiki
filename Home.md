@@ -7,19 +7,19 @@ The general category for metadata management and other related practices is defi
 
 * ["The FAIR Guiding Principles for scientific data management and stewardship"](https://www.nature.com/articles/sdata201618)
 
-Within the FAIR principles, the following controlled vocabularies get used (referenced, extended) to describe metadata for datasets and data catalog:
+Implementing the FAIR principles, the following controlled vocabularies get used (referenced, extended) to describe metadata for datasets and data catalog:
 
 * [DCMI](http://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
 * [DCAT](https://www.w3.org/TR/vocab-dcat/)
 * [VoID](https://www.w3.org/TR/void/#dataset)
 
-We may leverage some upper ontologies:
+We may also leverage some upper ontologies:
 
+* [SAGE Social Science Thesaurus](https://concepts.sagepub.com/vocabularies/social-science/en/groups) vocabulary
+* [NIH Mesh](https://id.nlm.nih.gov/mesh/) vocabulary (used by SAGE)
 * [Schema.org](https://schema.org/) vocabulary
 * [Library of Congress](http://id.loc.gov/authorities/subjects.html) subject headings and authorities
 * [DBpedia](https://wiki.dbpedia.org/) resources
-* [SAGE Social Science Thesaurus](https://concepts.sagepub.com/vocabularies/social-science/en/groups) vocabulary
-* [NIH Mesh](https://id.nlm.nih.gov/mesh/) vocabulary (used by SAGE)
 
 See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Vocabulary) page for detailed listings of our local entities -- and our TODO list.
 
