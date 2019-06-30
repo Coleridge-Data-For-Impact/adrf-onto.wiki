@@ -1,14 +1,19 @@
-A mid-level ontology for [linked data](http://linkeddata.org/) with the ADRF framework use cases, based on [*SKOS*](https://www.w3.org/TR/swbp-skos-core-guide/).
-
+This repo+wiki presents a mid-level ontology for [linked data](http://linkeddata.org/) within the ADRF framework use cases, based on [*SKOS*](https://www.w3.org/TR/swbp-skos-core-guide/).
 Note that ["Turtle"](https://www.w3.org/TR/turtle/) format is used for what people need to read and understand, 
 while [*JSON-LD*](https://json-ld.org/) format is used for the data that machines need to process.
 
-The following controlled vocabularies are used to describe metadata for datasets and data catalog:
+Overall, the "Rich Context" aspects of the ADRF framework -- that is to say, the *knowledge graph* work associated with ADRF -- represents an AI-augmented approach for data catalog, data curation, and data governance.
+The general category for metadata management and other related practices is defined by the [FAIR Data Principles](https://www.go-fair.org/fair-principles/) provide "guidelines to improve the _findability_, _accessibility_, _interoperability_, and _reuse_ of digital assets":
 
+* ["The FAIR Guiding Principles for scientific data management and stewardship"](https://www.nature.com/articles/sdata201618)
+
+Within the FAIR principles, the following controlled vocabularies get used (referenced, extended) to describe metadata for datasets and data catalog:
+
+* [DCMI](http://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
 * [DCAT](https://www.w3.org/TR/vocab-dcat/)
 * [VoID](https://www.w3.org/TR/void/#dataset)
 
-We leverage some upper ontologies:
+We may leverage some upper ontologies:
 
 * [Schema.org](https://schema.org/) vocabulary
 * [Library of Congress](http://id.loc.gov/authorities/subjects.html) subject headings and authorities
@@ -20,7 +25,7 @@ See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Voca
 
 # Learning Materials
 
-* ["Dataset Catalogs as a Foundation for FAIR* Data"](https://www.slideshare.net/tplasterer/dataset-catalogs-as-a-foundation-for-fair-data)
+* ["Dataset Catalogs as a Foundation for FAIR Data"](https://www.slideshare.net/tplasterer/dataset-catalogs-as-a-foundation-for-fair-data)
 * ["W3C: Complete Example of a Dataset Description"](https://www.w3.org/TR/hcls-dataset/#appendix_1)
 * ["Understanding Linked Data Formats"](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
 * ["A Standard to build Knowledge Graphs: 12 Facts about SKOS"](https://semantic-web.com/2017/08/21/standard-build-knowledge-graphs-12-facts-skos/)
