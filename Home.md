@@ -23,7 +23,15 @@ At its core, the Rich Context knowledge graph is a [DCAT-compliant data catalog]
 
 See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Vocabulary) page for detailed listings of our local entities -- and our TODO list.
 
-![Rich Context knowledge graph](https://github.com/Coleridge-Initiative/adrf-onto/blob/master/docs/graph_query.png)
+
+# Usage
+
+<img
+ src="https://github.com/Coleridge-Initiative/adrf-onto/blob/master/docs/graph_query.png"
+ alt="Rich Context knowledge graph"
+ width="800"
+ />
+
 
 # Learning Materials
 
