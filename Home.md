@@ -23,6 +23,8 @@ At its core, the Rich Context knowledge graph is a [DCAT-compliant data catalog]
 
 See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Vocabulary) page for detailed listings of our local entities -- and our TODO list.
 
+![Rich Context knowledge graph](https://github.com/Coleridge-Initiative/adrf-onto/blob/master/docs/graph_query.png)
+
 # Learning Materials
 
 * ["Dataset Catalogs as a Foundation for FAIR Data"](https://www.slideshare.net/tplasterer/dataset-catalogs-as-a-foundation-for-fair-data)
