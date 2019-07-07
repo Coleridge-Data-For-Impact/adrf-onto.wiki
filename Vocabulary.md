@@ -1,6 +1,10 @@
 # ADRF_Ontology
 
-A mid-level ontology to describe [linked data](http://linkeddata.org/) within the ADRF framework use cases.
+A mid-level ontology to describe Rich Context use cases within the ADRF framework.
+
+# Catalog
+
+A DCAT-compliant data catalog of the [datasets](#Dataset) within the ADRF framework.
 
 # Dataset
 
@@ -33,3 +37,5 @@ The organization of the ADRF framework user who is the designated [data steward]
 # Researcher
 
 Similar to [analysts](#Analyst) although from outside an agency, typically from academia.
+
+# Research_Publication
