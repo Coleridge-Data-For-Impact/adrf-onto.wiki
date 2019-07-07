@@ -2,18 +2,18 @@ This repo+wiki presents a mid-level ontology for [linked data](http://linkeddata
 Note that ["Turtle"](https://www.w3.org/TR/turtle/) format is used for what people need to read and understand, 
 while [*JSON-LD*](https://json-ld.org/) format is used for the data that machines need to process.
 
-Overall, the "Rich Context" aspects of the ADRF framework -- that is to say, the *knowledge graph* work associated with ADRF -- represents an AI-augmented approach for data catalog, data curation, and data governance.
+Overall, the Rich Context aspects of the ADRF framework -- that is to say, the *knowledge graph* work associated with ADRF -- represents an AI-augmented approach for data catalog, data curation, and data governance.
 The general category for metadata management and other related practices is defined by the [FAIR Data Principles](https://www.go-fair.org/fair-principles/) provide "guidelines to improve the _findability_, _accessibility_, _interoperability_, and _reuse_ of digital assets":
 
 * ["The FAIR Guiding Principles for scientific data management and stewardship"](https://www.nature.com/articles/sdata201618)
 
 Implementing the FAIR principles, the following controlled vocabularies get used (referenced, extended) to describe metadata for datasets and data catalog:
 
-* [DCMI](http://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
 * [DCAT](https://www.w3.org/TR/vocab-dcat/)
 * [VoID](https://www.w3.org/TR/void/#dataset)
+* [DCMI](http://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
 
-We may also leverage some upper ontologies:
+At its core, the Rich Context knowledge graph is a [DCAT-compliant data catalog](https://www.w3.org/TR/vocab-dcat/#conformance), then optionally the individual entities may leverage a set of upper ontologies:
 
 * [SAGE Social Science Thesaurus](https://concepts.sagepub.com/vocabularies/social-science/en/groups) vocabulary
 * [NIH Mesh](https://id.nlm.nih.gov/mesh/) vocabulary (used by SAGE)
