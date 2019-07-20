@@ -7,13 +7,17 @@ The general category for metadata management and other related practices is defi
 
 * ["The FAIR Guiding Principles for scientific data management and stewardship"](https://www.nature.com/articles/sdata201618)
 
-Implementing the FAIR principles, the following controlled vocabularies get used (referenced, extended) to describe metadata for datasets and data catalog:
+Implementing the FAIR principles, the following controlled vocabularies get used (referenced, extended) to describe metadata for datasets and data catalog, along with the research publications and researchers involved:
 
 * [DCAT](https://www.w3.org/TR/vocab-dcat/)
 * [VoID](https://www.w3.org/TR/void/#dataset)
+* [PAV](https://pav-ontology.github.io/pav/)
+* [FaBiO](https://sparontologies.github.io/fabio/current/fabio.html)
+* [CITO](https://sparontologies.github.io/cito/current/cito.html)
+* [FOAF](http://xmlns.com/foaf/spec/)
 * [DCMI](http://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
 
-At its core, the Rich Context knowledge graph is a [DCAT-compliant data catalog](https://www.w3.org/TR/vocab-dcat/#conformance), then optionally the individual entities may leverage a set of upper ontologies:
+At its core, the [Rich Context knowledge graph](https://coleridgeinitiative.org/richcontext) is a [DCAT-compliant data catalog](https://www.w3.org/TR/vocab-dcat/#conformance), then optionally the individual entities may leverage a set of upper ontologies:
 
 * [SAGE Social Science Thesaurus](https://concepts.sagepub.com/vocabularies/social-science/en/groups) vocabulary
 * [NIH Mesh](https://id.nlm.nih.gov/mesh/) vocabulary (used by SAGE)
@@ -35,9 +39,15 @@ See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Voca
 
 # Learning Materials
 
+* ["Rich Context in the Administrative Data Research Facility"](https://coleridgeinitiative.org/assets/docs/ADRF%20White%20Paper_%20Rich%20Context.pdf)
 * ["Dataset Catalogs as a Foundation for FAIR Data"](https://www.slideshare.net/tplasterer/dataset-catalogs-as-a-foundation-for-fair-data)
 * ["W3C: Complete Example of a Dataset Description"](https://www.w3.org/TR/hcls-dataset/#appendix_1)
 * ["Understanding Linked Data Formats"](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
 * ["Literature of Deep Learning for Graphs"](https://github.com/DeepGraphLearning/LiteratureDL4Graph)
 * ["A Standard to build Knowledge Graphs: 12 Facts about SKOS"](https://semantic-web.com/2017/08/21/standard-build-knowledge-graphs-12-facts-skos/)
 * ["Inspecting an ontology with RDFLib"](http://www.michelepasin.org/blog/2011/07/18/inspecting-an-ontology-with-rdflib/)
+
+# Helpful Tools
+
+* [EasyRDF Converter](http://www.easyrdf.org/converter)
+* [Google Dataset Search](https://toolbox.google.com/datasetsearch)
