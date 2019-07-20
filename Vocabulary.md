@@ -22,7 +22,7 @@ Staff from within an agency who make use of a [dataset](#Dataset), starting from
 
 The major processes in the lifecycle of a [dataset](#Dataset), including _ingestion_, _access request/approval_, _data preparation_, _archival_, and _destruction_.
 
-# Data_Provider
+# DataProvider
 
 An agency or other organization which owns a [dataset](#Dataset) available in the ADRF framework.
 
@@ -38,4 +38,4 @@ The organization of the ADRF framework user who is the designated [data steward]
 
 Similar to [analysts](#Analyst) although from outside an agency, typically from academia.
 
-# Research_Publication
+# ResearchPublication
