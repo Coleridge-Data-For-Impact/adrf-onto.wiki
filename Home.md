@@ -43,6 +43,7 @@ See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Voca
 * ["Dataset Catalogs as a Foundation for FAIR Data"](https://www.slideshare.net/tplasterer/dataset-catalogs-as-a-foundation-for-fair-data)
 * ["W3C: Complete Example of a Dataset Description"](https://www.w3.org/TR/hcls-dataset/#appendix_1)
 * ["Understanding Linked Data Formats"](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
+* ["Making Sense of Linked Data with Python"](https://www.oclc.org/developer/news/2016/making-sense-of-linked-data-with-python.en.html)
 * ["Literature of Deep Learning for Graphs"](https://github.com/DeepGraphLearning/LiteratureDL4Graph)
 * ["A Standard to build Knowledge Graphs: 12 Facts about SKOS"](https://semantic-web.com/2017/08/21/standard-build-knowledge-graphs-12-facts-skos/)
 * ["Inspecting an ontology with RDFLib"](http://www.michelepasin.org/blog/2011/07/18/inspecting-an-ontology-with-rdflib/)
@@ -51,3 +52,4 @@ See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Voca
 
 * [EasyRDF Converter](http://www.easyrdf.org/converter)
 * [Google Dataset Search](https://toolbox.google.com/datasetsearch)
+* [OpenAIRE API](https://develop.openaire.eu/api.html)
