@@ -9,6 +9,7 @@ The general category for metadata management and other related practices is defi
 
 Implementing the FAIR principles, the following controlled vocabularies get used (referenced, extended) to describe metadata for datasets and data catalog, along with the research publications and researchers involved:
 
+* [POD](https://project-open-data.cio.gov/v1.1/schema/)
 * [DCAT](https://www.w3.org/TR/vocab-dcat/)
 * [VoID](https://www.w3.org/TR/void/#dataset)
 * [PAV](https://pav-ontology.github.io/pav/)
