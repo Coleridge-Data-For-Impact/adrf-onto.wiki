@@ -21,7 +21,7 @@ This entity is the central focus for representing metadata about data, including
 
 Subclassed from [DCAT:Dataset](https://www.w3.org/TR/vocab-dcat/#class-dataset).
 
-# DataProvider
+# Provider
 
 An organization that publishes and curates research [dataset](#Dataset) available in the ADRF framework.
 
@@ -52,7 +52,7 @@ The major processes in the lifecycle of a [dataset](#Dataset), including _ingest
 
 # Data_Steward 
 
-A user of the ADRF framework, nominated by the [data provider](#Data_Provider), who is responsible for reviewing project requests for a given [dataset](#Dataset) and exports from projects using it; who also provides descriptions of columns in the tables within that [dataset](#Dataset).
+A user of the ADRF framework, nominated by the [data provider](#Provider), who is responsible for reviewing project requests for a given [dataset](#Dataset) and exports from projects using it; who also provides descriptions of columns in the tables within that [dataset](#Dataset).
 
 # Data_Steward_Organization
 
