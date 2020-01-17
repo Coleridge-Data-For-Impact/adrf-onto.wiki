@@ -27,7 +27,7 @@ An organization that publishes and curates research [dataset](#Dataset) availabl
 
 Subclassed from [FOAF:Organization](http://xmlns.com/foaf/spec/#term_Organization).
 
-# Researcher
+# Author
 
 An author of a [research publication](#ResearchPublication) that uses [datasets](#Dataset) for research. Similar to [analysts](#Analyst) although from outside an agency, typically from academia.
 
