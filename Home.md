@@ -23,7 +23,7 @@ Implementing the FAIR principles, the following controlled vocabularies get used
 * [CITO](https://sparontologies.github.io/cito/current/cito.html)
 * [FOAF](http://xmlns.com/foaf/spec/)
 * [DCMI](http://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
-* [MADS/REF](http://id.loc.gov/ontologies/madsrdf/v1.html)
+* [MADS/RDF](http://id.loc.gov/ontologies/madsrdf/v1.html)
 
 At its core, the [Rich Context knowledge graph](https://coleridgeinitiative.org/richcontext) is a [DCAT-compliant data catalog](https://www.w3.org/TR/vocab-dcat/#conformance), then optionally the individual entities may leverage a set of upper ontologies:
 
