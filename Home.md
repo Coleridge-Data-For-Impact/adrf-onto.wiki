@@ -23,6 +23,7 @@ Implementing the FAIR principles, the following controlled vocabularies get used
 * [CITO](https://sparontologies.github.io/cito/current/cito.html)
 * [FOAF](http://xmlns.com/foaf/spec/)
 * [DCMI](http://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
+* [MADS/REF](http://id.loc.gov/ontologies/madsrdf/v1.html)
 
 At its core, the [Rich Context knowledge graph](https://coleridgeinitiative.org/richcontext) is a [DCAT-compliant data catalog](https://www.w3.org/TR/vocab-dcat/#conformance), then optionally the individual entities may leverage a set of upper ontologies:
 
@@ -48,6 +49,7 @@ See the [Vocabulary](https://github.com/Coleridge-Initiative/adrf-onto/wiki/Voca
 # Learning Materials
 
 * ["Rich Context in the Administrative Data Research Facility"](https://coleridgeinitiative.org/assets/docs/ADRF%20White%20Paper_%20Rich%20Context.pdf)
+* ["Knowledge Graphs"](https://arxiv.org/abs/2003.02320)
 * [*Semantic Modeling for Data*](https://learning.oreilly.com/library/view/semantic-modeling-for/9781492054269/#)
 * ["Dataset Catalogs as a Foundation for FAIR Data"](https://www.slideshare.net/tplasterer/dataset-catalogs-as-a-foundation-for-fair-data)
 * ["W3C: Complete Example of a Dataset Description"](https://www.w3.org/TR/hcls-dataset/#appendix_1)
