@@ -29,7 +29,8 @@ Subclassed from [FOAF:Organization](http://xmlns.com/foaf/spec/#term_Organizatio
 
 # Author
 
-An author of a [research publication](#ResearchPublication) that uses [datasets](#Dataset) for research. Similar to [analysts](#Analyst) although from outside an agency, typically from academia.
+An author of a [research publication](#ResearchPublication) that uses [datasets](#Dataset) for research. 
+May be an analyst from an agency or a researcher from academia.
 
 Subclassed from [FOAF:Person](http://xmlns.com/foaf/spec/#term_Person).
 
@@ -39,16 +40,14 @@ A research publication (aka, scholarly article) that uses [datasets](#Dataset) f
 
 Subclassed from [FaBiO:ResearchPaper](https://sparontologies.github.io/fabio/current/fabio.html#d4e5233).
 
+# Topic
+
+A topic used for search and discovery of [research publications](#ResearchPublication).
+
+Subclassed from [madsrdf:Topic](http://id.loc.gov/ontologies/madsrdf/v1.html#Topic)
+
 ---
 (TODO)
-
-# Analyst
-
-Staff from within an agency who make use of a [dataset](#Dataset), starting from a topic of interest, then pulling together related publications, data, tools, and examples of analysis to plan and specify the work they need to perform.
-
-# Dataset_Lifecycle
-
-The major processes in the lifecycle of a [dataset](#Dataset), including _ingestion_, _access request/approval_, _data preparation_, _archival_, and _destruction_.
 
 # Data_Steward 
 
